@@ -1,0 +1,62 @@
+services:
+  api:
+    build: ../../api
+    container_name: ai_api
+    env_file: ../../.env
+    ports: ["8000:8000"]
+    depends_on: [postgres, minio, redis, mlflow]
+    volumes:
+      - ../../api:/app
+  worker:
+    build: ../../api
+    container_name: ai_worker
+    command: ["bash","-lc","celery -A app.workers.celery_app app worker -l INFO"]
+    env_file: ../../.env
+    depends_on: [api, redis]
+    volumes:
+      - ../../api:/app
+  postgres:
+    image: postgres:15
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+    ports: ["5432:5432"]
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+  redis:
+    image: redis:7
+    ports: ["6379:6379"]
+  minio:
+    image: minio/minio:RELEASE.2024-05-10T01-41-38Z
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD}
+    ports: ["9000:9000","9001:9001"]
+    volumes:
+      - minio:/data
+  mlflow:
+    image: ghcr.io/mlflow/mlflow:latest
+    command: >
+      mlflow server
+      --host 0.0.0.0
+      --port 5000
+      --backend-store-uri sqlite:///mlflow.db
+      --default-artifact-root s3://mlflow/
+    environment:
+      MLFLOW_S3_ENDPOINT_URL: http://minio:9000
+      AWS_ACCESS_KEY_ID: ${S3_ACCESS_KEY}
+      AWS_SECRET_ACCESS_KEY: ${S3_SECRET_KEY}
+      AWS_DEFAULT_REGION: ${S3_REGION}
+    ports: ["5050:5000"]
+  web:
+    build: ../../web
+    env_file: ../../.env
+    ports: ["3000:3000"]
+    depends_on: [api]
+    volumes:
+      - ../../web:/usr/src/app
+volumes:
+  pgdata: {}
+  minio: {}

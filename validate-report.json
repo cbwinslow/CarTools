@@ -1,0 +1,302 @@
+{
+  "root": "/home/foomanchu8008/car_tools",
+  "results": [
+    {
+      "path": ".env.example",
+      "required": true,
+      "exists": true,
+      "sha256": "97b466ae331d778110924427340043fd0b94346217a85b480d8c68dd9fec0176"
+    },
+    {
+      "path": "project/api/Dockerfile",
+      "required": true,
+      "exists": true,
+      "sha256": "8434acdfb483c0641555ca62e7b58b563e5b938dcc44d6ac82ccbcfe7b018f88"
+    },
+    {
+      "path": "project/api/requirements.txt",
+      "required": true,
+      "exists": true,
+      "sha256": "acacf72203b675f9489aa84ad27c2ffaffb68afd9656afe84c633aa264df1335"
+    },
+    {
+      "path": "project/api/app/main.py",
+      "required": true,
+      "exists": true,
+      "sha256": "976cc88a3719b5768b67d6c5471c3f89d4455c6fc83cbe8b028cd438e890a52a"
+    },
+    {
+      "path": "project/api/app/routers/uploads.py",
+      "required": true,
+      "exists": true,
+      "sha256": "6dbc635cc40e7e6f5586465d81886fef0dc53f6b1458fb3f22334b2e18afe104"
+    },
+    {
+      "path": "project/api/app/routers/reports.py",
+      "required": true,
+      "exists": true,
+      "sha256": "9837ce4516425928e9c1f5429518de962a664c7ea4b82336ecbf7c75cbf9be19"
+    },
+    {
+      "path": "project/api/app/routers/inference.py",
+      "required": true,
+      "exists": true,
+      "sha256": "ac3e83b7e986858fe0783f07325310be9af1328f043820572ed6081ec39cb5f0"
+    },
+    {
+      "path": "project/api/app/routers/valuation.py",
+      "required": true,
+      "exists": true,
+      "sha256": "59297d7c7e166aeaf258394f4adabd610a89d61f6263469fd8469521ebe4872b"
+    },
+    {
+      "path": "project/api/app/services/storage.py",
+      "required": true,
+      "exists": true,
+      "sha256": "7d87ec68bcdc3c683ff751da02b90704f8852feed57ac9ea0728ff7187187425"
+    },
+    {
+      "path": "project/api/app/services/report.py",
+      "required": true,
+      "exists": true,
+      "sha256": "f4a22f8c64bbd5dc99d531b3629e667f0dcd94d2419bcd9e490d217289529b92"
+    },
+    {
+      "path": "project/api/app/services/inference.py",
+      "required": true,
+      "exists": true,
+      "sha256": "9515e61679bab8830090c55948ce122d387ace78a458fc7daa462ae3b9ac1dff"
+    },
+    {
+      "path": "project/api/app/services/valuation.py",
+      "required": true,
+      "exists": true,
+      "sha256": "f5185f94261706dcd3a86c33b64a7148ee6517be74c7e82e2420ca10415a121f"
+    },
+    {
+      "path": "project/web/Dockerfile",
+      "required": true,
+      "exists": true,
+      "sha256": "09bdc7fa7676e097c5115cc7330bf1a992dc86f1e1c8df51bcf49c5ea5c03b95"
+    },
+    {
+      "path": "project/web/package.json",
+      "required": true,
+      "exists": true,
+      "sha256": "ff628793f96f43d9797a52bf6b3f2dc22ca5d76e4a5c6dca0a588fad4821db2f"
+    },
+    {
+      "path": "project/web/pages/index.js",
+      "required": true,
+      "exists": true,
+      "sha256": "566a422409f0bf8a01bb2040b225e9d12da78d9ec6e0eaba5630261028025fc9"
+    },
+    {
+      "path": "project/infra/compose/docker-compose.yml",
+      "required": true,
+      "exists": true,
+      "sha256": "f920acd434f6fdcd74953de649661059005b349a85b9c2f75ea80ec158d7ca63"
+    },
+    {
+      "path": "project/api/app/routers/health.py",
+      "required": false,
+      "exists": true,
+      "sha256": "d1974cccf725cb03f7011bf9a5c0465c68a4fed933b06093c16a65910f7cd731"
+    },
+    {
+      "path": "project/api/app/routers/vin.py",
+      "required": false,
+      "exists": true,
+      "sha256": "4a0c5b11a7dbe0665e33d5b535a8818418d1d07e786a5ffd9c6f2272a3b13ed2"
+    },
+    {
+      "path": "project/api/app/routers/inspections.py",
+      "required": false,
+      "exists": true,
+      "sha256": "de10bdb3a2960d5344231c761afe2b70597e65d07c7fedfe942c157612b6d34b"
+    },
+    {
+      "path": "project/api/app/routers/feedback.py",
+      "required": false,
+      "exists": true,
+      "sha256": "9dd83a69bf303e710815d9694e4cf5407740ae2ee35bdc6cb909c2348923aae7"
+    },
+    {
+      "path": "project/api/app/workers/celery_app.py",
+      "required": false,
+      "exists": true,
+      "sha256": "cc6fcf810e0e7e83c5bc98fb9845fc00849abce2d923b13895a65c171c23a79a"
+    },
+    {
+      "path": "project/scripts/bootstrap.sh",
+      "required": false,
+      "exists": true,
+      "sha256": "73ab7ea264637b085b15bd74c54b77717d210973e1fcfa789967240e4e0f8ade"
+    },
+    {
+      "path": "docs/product/Photo_Capture_Guide.pdf",
+      "required": false,
+      "exists": true,
+      "sha256": "a410b2237bf00867a86652fdf24f3148084159ebe732bb1151d8dbcd73b1d139"
+    },
+    {
+      "path": "docs/architecture/TECH_STACK.md",
+      "required": false,
+      "exists": true,
+      "sha256": "ec77def74b3dc76c54508aaac11cfefe142f91b515f4ed4e96f684094559fe80"
+    },
+    {
+      "path": "docs/data/DATA_SCHEMA.md",
+      "required": false,
+      "exists": true,
+      "sha256": "886a2950cc5529e038b7b1487e9f0e2baaa6217f504f89029637cb47a57a884e"
+    },
+    {
+      "path": "docs/data/ONTOLOGY.md",
+      "required": false,
+      "exists": true,
+      "sha256": "d4276479d62eaef1e63d30c810d0a1f120f5725fefa401235a15634011cee072"
+    },
+    {
+      "path": "docs/devops/DEPLOYMENT.md",
+      "required": false,
+      "exists": true,
+      "sha256": "868f5c881ae6b83e1ce4cbf9f946030b7df9e64858147da0c12e6cceef0d82ca"
+    },
+    {
+      "path": "docs/legal/LEGAL_COMPLIANCE.md",
+      "required": false,
+      "exists": true,
+      "sha256": "64a48fc88657577a8f6f776f5d26e6e832b91e1393e30db9778586833dad24ab"
+    },
+    {
+      "path": "docs/product/FEATURE_MATRIX.md",
+      "required": false,
+      "exists": true,
+      "sha256": "adc26c4176c03073713fcc21c2db942a9bb6f969bc51b3b4e616ca2c4617a99a"
+    },
+    {
+      "path": "docs/product/GAMEPLAN.md",
+      "required": false,
+      "exists": true,
+      "sha256": "f9c8ccc0cc19dc4322f142926427f5b1745866966d8324b1e95e0ebf7f6807e7"
+    },
+    {
+      "path": "docs/product/TASKS.md",
+      "required": false,
+      "exists": true,
+      "sha256": "6b2dfed9599979e4e8e26ebf352baf415529cb4620b960b45d2ecacd73b5cbab"
+    },
+    {
+      "path": "docs/requirements/SRS.md",
+      "required": false,
+      "exists": true,
+      "sha256": "c707c4731672e0f01009b0c80b104a2f87da828a537a1e12799e0e3c9b221a77"
+    },
+    {
+      "path": "docs/security/SECURITY.md",
+      "required": false,
+      "exists": true,
+      "sha256": "e0c32cecd59512f066a3f70d04d63f054bb44d080dff3596ce77f76d96ad34fa"
+    },
+    {
+      "path": "docs/FOLDERS.md",
+      "required": false,
+      "exists": true,
+      "sha256": "e0537fcf99b2144e0ba8732c09de0c54473cdc828e16df7947b1187a21dd8d2d"
+    }
+  ],
+  "duplicates": [
+    {
+      "duplicate": "README (2).md",
+      "canonical": "README.md",
+      "canonical_exists": true
+    },
+    {
+      "duplicate": "README (1).md",
+      "canonical": "README.md",
+      "canonical_exists": true
+    },
+    {
+      "duplicate": "docs/FOLDERS (1).md",
+      "canonical": "docs/FOLDERS.md",
+      "canonical_exists": true
+    },
+    {
+      "duplicate": "project/api/requirements (1).txt",
+      "canonical": "project/api/requirements.txt",
+      "canonical_exists": true
+    },
+    {
+      "duplicate": "project/web/pages/index (1).js",
+      "canonical": "project/web/pages/index.js",
+      "canonical_exists": true
+    },
+    {
+      "duplicate": "project/api/app/main (1).py",
+      "canonical": "project/api/app/main.py",
+      "canonical_exists": true
+    },
+    {
+      "duplicate": "docs/product/FEATURE_MATRIX (1).md",
+      "canonical": "docs/product/FEATURE_MATRIX.md",
+      "canonical_exists": true
+    },
+    {
+      "duplicate": "docs/product/GAMEPLAN (1).md",
+      "canonical": "docs/product/GAMEPLAN.md",
+      "canonical_exists": true
+    },
+    {
+      "duplicate": "docs/product/TASKS (1).md",
+      "canonical": "docs/product/TASKS.md",
+      "canonical_exists": true
+    },
+    {
+      "duplicate": "docs/requirements/SRS (1).md",
+      "canonical": "docs/requirements/SRS.md",
+      "canonical_exists": true
+    },
+    {
+      "duplicate": "docs/security/SECURITY (1).md",
+      "canonical": "docs/security/SECURITY.md",
+      "canonical_exists": true
+    },
+    {
+      "duplicate": "docs/legal/LEGAL_COMPLIANCE (1).md",
+      "canonical": "docs/legal/LEGAL_COMPLIANCE.md",
+      "canonical_exists": true
+    }
+  ],
+  "extras": [
+    "project/api/requirements (1).txt",
+    "project/web/pages/index (1).js",
+    "project/api/app/main (1).py",
+    "project/api/app/core/config.py",
+    "docs/FOLDERS (1).md",
+    "docs/product/FEATURE_MATRIX (1).md",
+    "docs/product/GAMEPLAN (1).md",
+    "docs/product/TASKS (1).md",
+    "docs/requirements/SRS (1).md",
+    "docs/security/SECURITY (1).md",
+    "docs/legal/LEGAL_COMPLIANCE (1).md",
+    "dedupe_cleanup.sh",
+    "README (2).md",
+    "README.md",
+    "validate_tree.py",
+    ".env",
+    "README (1).md",
+    "docs/FOLDERS (1).md",
+    "project/api/requirements (1).txt",
+    "project/web/pages/index (1).js",
+    "project/api/app/main (1).py",
+    "project/api/app/core/config.py",
+    "docs/product/FEATURE_MATRIX (1).md",
+    "docs/product/GAMEPLAN (1).md",
+    "docs/product/TASKS (1).md",
+    "docs/requirements/SRS (1).md",
+    "docs/security/SECURITY (1).md",
+    "docs/legal/LEGAL_COMPLIANCE (1).md"
+  ],
+  "missing_required": 0
+}
